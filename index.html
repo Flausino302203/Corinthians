@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Corinthians - O Timão do Povo</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/coringao.png" alt="Logotipo Corinthians" class="nav-img" loading="lazy" width="175" height="auto" style="object-fit:contain;">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Seja Sócio</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao">
+                  Acessibilidade
+                </button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista ">
+                  <button id="aumentar-fonte" class="btn btn-primary fw-bold">+</button>       
+                  <button id="diminuir-fonte" class="btn btn-primary fw-bold">-</button>
+                  <button id="alterna-contraste" class="btn btn-primary fw-bold">
+                     <i class="bi bi-shadows"></i>
+                  </button>
+                </div>
+              </div>                         
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">Conheça o gigante brasileiro: Corinthians</h1>
+                    <img src="img/aslendas.png" alt="Corinthians em destaque, símbolo de paixão e tradição" class="mb-3" width="auto"
+                        height="300" loading="lazy">
+                    <a href="#corinthians-historia"
+                        class="btn btn-primary btn-lg botao-inicio fw-semibold">Veja a história</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="corinthians-historia" class="my-5 pt-6 secao-Racionais">
+            <div class="container d-flex align-items-center flex-row-reverse">
+                <div class="col-5 text-center">
+                    <img src="img/6.jpg" 
+                        class="rounded-pill img-fluid shadow" 
+                        width="546" height="662" loading="lazy"
+                        alt="Corinthians em destaque, clube brasileiro tradicional">
+                </div>
+                <div class="col-7">
+                    <h2>Corinthians</h2>
+                    <p class="p-2">
+                        O Sport Club Corinthians Paulista é um dos maiores clubes de futebol do Brasil e do mundo, sinônimo de paixão, tradição e conquistas. Fundado em 1910, o Corinthians é conhecido como o "Timão" e possui uma das maiores torcidas do planeta.
+                        Ao longo de sua história, o clube conquistou inúmeros títulos importantes, incluindo o Mundial de Clubes da FIFA, a Copa Libertadores da América, além de diversos Campeonatos Brasileiros e Paulistas.
+                        O Corinthians é admirado por sua garra, sua fiel torcida e sua representatividade no futebol brasileiro, sendo considerado um verdadeiro símbolo do esporte nacional.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-1 mt-3 fundo-galeria ">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-6">
+                        <img src="img/1.jpg"
+                            class="img-fluid rounded-5" loading="lazy"
+                            alt="Ferrari clássica em exposição, destaque para o design italiano">
+                    </div>
+                    <div class="col-md-5">
+                        <img src="img/2.jpg" class="img-fluid rounded-5"
+                            loading="lazy"
+                            alt="Detalhe do design esportivo de uma Ferrari">
+                    </div>
+                    <div class="row justify-content-md-center">
+                        <div class="col-md-5">
+                            <img src="img/3.jpg"
+                                class="img-fluid rounded-5" loading="lazy"
+                                alt="Equipe Ferrari celebrando em evento automotivo">
+                        </div>
+                        <div class="col-md-6">
+                            <img src="img/5.jpg" class="img-fluid rounded-5"
+                                loading="lazy"
+                                alt="Ferrari F40 recebendo prêmio em concurso de elegância">
+                        </div>
+                        <div class="row justify-content-md-center">
+                            <div class="col-12">
+                                <img src="img/8.png"
+                                    class="img-fluid rounded-5 galeria-fullwidth" loading="lazy"
+                                    alt="Capacete personalizado Ferrari, símbolo de tradição esportiva">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3 titulo-formulario">Sinta a emoção do Timão</h2>
+                    <form id="contato-form">
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill tamanho-botao">Seja Sócio</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <script>
+        document.getElementById('contato-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            window.location.href = 'https://www.corinthians.com.br/';
+        });
+        </script>
+    </main>
+    <footer class="text-center p-3 fst-italic">
+        <p>Siga-nos para mais sobre o Corinthians:</p>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-twitter-x"></i>
+        <i class="bi bi-tiktok"></i>
+        <i class="bi bi-whatsapp"></i>
+        <p class="mt-3">Made by Julia. Aqui é Corinthians, aqui é emoção!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
